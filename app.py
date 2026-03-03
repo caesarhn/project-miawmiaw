@@ -99,7 +99,7 @@ def classify():
         
         # Load model
         try:
-            model = load_model('mobilenet_model.h5')  # Make sure your model.h5 is in the same directory
+            model = load_model('mobilenet_3march.h5')  # Make sure your model.h5 is in the same directory
         except FileNotFoundError:
             return jsonify({'error': 'Model file not found. Please ensure model.h5 is in the application directory.'}), 500
         except Exception as e:
